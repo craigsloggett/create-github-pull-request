@@ -50,7 +50,7 @@ runs:
   steps:
     - name: Create GitHub Pull Request
       id: create-github-pull-request
-      run: ${{ github.action_path }}/src/create_github_pull_request.sh
+      run: ${{ github.action_path }}/src/create-github-pull-request.sh
       shell: sh
       env:
         PULL_REQUEST_TITLE: ${{ inputs.title }}
